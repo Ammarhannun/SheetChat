@@ -1,0 +1,241 @@
+Date,Product,Store,Units,Sales
+2026-11-01,Notebook,Sydney Central,3,36
+2026-11-02,Pen,Parramatta,10,15
+2026-11-02,Notebook,Chatswood,2,24
+2026-11-03,Water Bottle,Sydney Central,4,52
+2026-11-05,Notebook,Parramatta,5,60
+2026-11-06,Pen,Chatswood,12,18.0
+2026-11-07,Water Bottle,Sydney Central,7,91
+2026-11-08,Desk Lamp,Parramatta,2,70
+2026-11-01,Notebook,Chatswood,9,108
+2026-11-02,Pen,Sydney Central,4,6.0
+2026-11-03,Water Bottle,Parramatta,11,143
+2026-11-04,Desk Lamp,Chatswood,6,210
+2026-11-05,Notebook,Sydney Central,1,12
+2026-11-06,Pen,Parramatta,8,12.0
+2026-11-07,Water Bottle,Chatswood,3,39
+2026-11-08,Desk Lamp,Sydney Central,10,350
+2026-11-01,Notebook,Parramatta,5,60
+2026-11-02,Pen,Chatswood,12,
+2026-11-03,Water Bottle,Sydney Central,7,91
+2026-11-04,Desk Lamp,Parramatta,2,70
+2026-11-05,Notebook,Chatswood,9,108
+2026-11-06,Pen,Sydney Central,4,6.0
+2026-11-07,Water Bottle,Parramatta,11,143
+2026-11-08,Desk Lamp,Chatswood,6,210
+2026-11-01,Notebook,Sydney Central,1,12
+2026-11-02,Pen,Parramatta,8,12.0
+2026-11-03,Water Bottle,Chatswood,3,39
+2026-11-04,Desk Lamp,Sydney Central,10,350
+2026-11-05,Notebook,Parramatta,5,60
+2026-11-06,Pen,Chatswood,12,18.0
+2026-11-07,Water Bottle,Sydney Central,7,91
+2026-11-08,Desk Lamp,Parramatta,2,70
+2026-11-01,Notebook,Chatswood,9,108
+2026-11-02,Pen,Sydney Central,4,6.0
+2026-11-03,Water Bottle,Parramatta,11,143
+2026-11-04,Desk Lamp,Chatswood,6,210
+2026-11-05,Notebook,Sydney Central,1,12
+2026-11-06,Pen,Parramatta,8,12.0
+2026-11-07,Water Bottle,Chatswood,3,39
+2026-11-08,Desk Lamp,Sydney Central,10,350
+2026-11-01,Notebook,Parramatta,5,60
+2026-11-02,Pen,Chatswood,12,18.0
+2026-11-03,Water Bottle,Sydney Central,7,91
+2026-11-04,Desk Lamp,Parramatta,2,70
+2026-11-05,Notebook,Chatswood,9,108
+2026-11-06,Pen,Sydney Central,4,6.0
+2026-11-07,Water Bottle,Parramatta,11,143
+2026-11-08,Desk Lamp,Chatswood,6,210
+2026-11-01,Notebook,Sydney Central,1,12
+2026-11-02,Pen,Parramatta,8,12.0
+2026-11-03,Water Bottle,Chatswood,3,39
+2026-11-04,Desk Lamp,Sydney Central,10,350
+2026-11-05,Notebook,Parramatta,5,60
+2026-11-06,Pen,Chatswood,12,18.0
+2026-11-07,Water Bottle,Sydney Central,7,91
+2026-11-08,Desk Lamp,Parramatta,2,70
+2026-11-01,Notebook,Chatswood,9,108
+2026-11-02,Pen,Sydney Central,4,6.0
+2026-11-03,Water Bottle,Parramatta,11,143
+2026-11-04,Desk Lamp,Chatswood,6,210
+2026-11-05,Notebook,Sydney Central,1,12
+2026-11-06,Pen,Parramatta,8,12.0
+2026-11-07,Water Bottle,Chatswood,3,39
+2026-11-08,Desk Lamp,Sydney Central,10,350
+2026-11-01,Notebook,Parramatta,5,60
+2026-11-02,Pen,Chatswood,12,18.0
+2026-11-03,Water Bottle,Sydney Central,7,91
+2026-11-04,Desk Lamp,Parramatta,2,70
+2026-11-05,Notebook,Chatswood,9,108
+2026-11-06,Pen,Sydney Central,4,6.0
+2026-11-07,Water Bottle,Parramatta,11,143
+2026-11-08,Desk Lamp,Chatswood,6,210
+2026-11-01,Notebook,Sydney Central,1,12
+2026-11-02,Pen,Parramatta,8,12.0
+2026-11-03,Water Bottle,Chatswood,3,39
+2026-11-04,Desk Lamp,Sydney Central,10,350
+2026-11-05,Notebook,Parramatta,5,60
+2026-11-06,Pen,Chatswood,12,18.0
+2026-11-07,Water Bottle,Sydney Central,7,91
+2026-11-08,Desk Lamp,Parramatta,2,70
+2026-11-01,Notebook,Chatswood,9,108
+2026-11-02,Pen,Sydney Central,4,
+2026-11-03,Water Bottle,Parramatta,11,143
+2026-11-04,Desk Lamp,Chatswood,6,210
+2026-11-05,Notebook,Sydney Central,1,12
+2026-11-06,Pen,Parramatta,8,12.0
+2026-11-07,Water Bottle,Chatswood,3,39
+2026-11-08,Desk Lamp,Sydney Central,10,350
+2026-11-01,Notebook,Parramatta,5,60
+2026-11-02,Pen,Chatswood,12,18.0
+2026-11-03,Water Bottle,Sydney Central,7,91
+2026-11-04,Desk Lamp,Parramatta,2,70
+2026-11-05,Notebook,Chatswood,9,108
+2026-11-06,Pen,Sydney Central,4,6.0
+2026-11-07,Water Bottle,Parramatta,11,143
+2026-11-08,Desk Lamp,Chatswood,6,210
+2026-11-01,Notebook,Sydney Central,1,12
+2026-11-02,Pen,Parramatta,8,12.0
+2026-11-03,Water Bottle,Chatswood,3,39
+2026-11-04,Desk Lamp,Sydney Central,10,350
+2026-11-05,Notebook,Parramatta,5,60
+2026-11-06,Pen,Chatswood,12,18.0
+2026-11-07,Water Bottle,Sydney Central,7,91
+2026-11-08,Desk Lamp,Parramatta,2,70
+2026-11-01,Notebook,Chatswood,9,108
+2026-11-02,Pen,Sydney Central,4,6.0
+2026-11-03,Water Bottle,Parramatta,11,143
+2026-11-04,Desk Lamp,Chatswood,6,210
+2026-11-05,Notebook,Sydney Central,1,12
+2026-11-06,Pen,Parramatta,8,12.0
+2026-11-07,Water Bottle,Chatswood,3,39
+2026-11-08,Desk Lamp,Sydney Central,10,350
+2026-11-01,Notebook,Parramatta,5,60
+2026-11-02,Pen,Chatswood,12,18.0
+2026-11-03,Water Bottle,Sydney Central,7,91
+2026-11-04,Desk Lamp,Parramatta,2,70
+2026-11-05,Notebook,Chatswood,9,108
+2026-11-06,Pen,Sydney Central,4,6.0
+2026-11-07,Water Bottle,Parramatta,11,143
+2026-11-08,Desk Lamp,Chatswood,6,210
+2026-11-01,Notebook,Sydney Central,1,12
+2026-11-02,Pen,Parramatta,8,12.0
+2026-11-03,Water Bottle,Chatswood,3,39
+2026-11-04,Desk Lamp,Sydney Central,10,350
+2026-11-05,Notebook,Parramatta,5,60
+2026-11-06,Pen,Chatswood,12,18.0
+2026-11-07,Water Bottle,Sydney Central,7,91
+2026-11-08,Desk Lamp,Parramatta,2,70
+2026-11-01,Notebook,Chatswood,9,108
+2026-11-02,Pen,Sydney Central,4,6.0
+2026-11-03,Water Bottle,Parramatta,11,143
+2026-11-04,Desk Lamp,Chatswood,6,210
+2026-11-05,Notebook,Sydney Central,1,12
+2026-11-06,Pen,Parramatta,8,12.0
+2026-11-07,Water Bottle,Chatswood,3,39
+2026-11-08,Desk Lamp,Sydney Central,10,350
+2026-11-01,Notebook,Parramatta,5,60
+2026-11-02,Pen,Chatswood,12,18.0
+2026-11-03,Water Bottle,Sydney Central,7,91
+2026-11-04,Desk Lamp,Parramatta,2,70
+2026-11-05,Notebook,Chatswood,9,108
+2026-11-06,Pen,Sydney Central,4,6.0
+2026-11-07,Water Bottle,Parramatta,11,143
+2026-11-08,Desk Lamp,Chatswood,6,210
+2026-11-01,Notebook,Sydney Central,1,12
+2026-11-02,Pen,Parramatta,8,12.0
+2026-11-03,Water Bottle,Chatswood,3,39
+2026-11-04,Desk Lamp,Sydney Central,10,350
+2026-11-05,Notebook,Parramatta,5,60
+2026-11-06,Pen,Chatswood,12,18.0
+2026-11-07,Water Bottle,Sydney Central,7,91
+2026-11-08,Desk Lamp,Parramatta,2,70
+2026-11-01,Notebook,Chatswood,9,108
+2026-11-02,Pen,Sydney Central,4,6.0
+2026-11-03,Water Bottle,Parramatta,11,143
+2026-11-04,Desk Lamp,Chatswood,6,210
+2026-11-05,Notebook,Sydney Central,1,12
+2026-11-06,Pen,Parramatta,8,12.0
+2026-11-07,Water Bottle,Chatswood,3,39
+2026-11-08,Desk Lamp,Sydney Central,10,350
+2026-11-01,Notebook,Parramatta,5,60
+2026-11-02,Pen,Chatswood,12,18.0
+2026-11-03,Water Bottle,Sydney Central,7,91
+2026-11-04,Desk Lamp,Parramatta,2,70
+2026-11-05,Notebook,Chatswood,9,108
+2026-11-06,Pen,Sydney Central,4,6.0
+2026-11-07,Water Bottle,Parramatta,11,143
+2026-11-08,Desk Lamp,Chatswood,6,210
+2026-11-01,Notebook,Sydney Central,1,12
+2026-11-02,Pen,Parramatta,8,12.0
+2026-11-03,Water Bottle,Chatswood,3,39
+2026-11-04,Desk Lamp,Sydney Central,10,350
+2026-11-05,Notebook,Parramatta,5,60
+2026-11-06,Pen,Chatswood,12,18.0
+2026-11-07,Water Bottle,Sydney Central,7,91
+2026-11-08,Desk Lamp,Parramatta,2,70
+2026-11-01,Notebook,Chatswood,9,108
+2026-11-02,Pen,Sydney Central,4,6.0
+2026-11-03,Water Bottle,Parramatta,11,143
+2026-11-04,Desk Lamp,Chatswood,6,210
+2026-11-05,Notebook,Sydney Central,1,12
+2026-11-06,Pen,Parramatta,8,12.0
+2026-11-07,Water Bottle,Chatswood,3,39
+2026-11-08,Desk Lamp,Sydney Central,10,350
+2026-11-01,Notebook,Parramatta,5,60
+2026-11-02,Pen,Chatswood,12,18.0
+2026-11-03,Water Bottle,Sydney Central,7,91
+2026-11-04,Desk Lamp,Parramatta,2,70
+2026-11-05,Notebook,Chatswood,9,108
+2026-11-06,Pen,Sydney Central,4,6.0
+2026-11-07,Water Bottle,Parramatta,11,143
+2026-11-08,Desk Lamp,Chatswood,6,210
+2026-11-01,Notebook,Sydney Central,1,12
+2026-11-02,Pen,Parramatta,8,12.0
+2026-11-03,Water Bottle,Chatswood,3,39
+2026-11-04,Desk Lamp,Sydney Central,10,350
+2026-11-05,Notebook,Parramatta,5,60
+2026-11-06,Pen,Chatswood,12,18.0
+2026-11-07,Water Bottle,Sydney Central,7,91
+2026-11-08,Desk Lamp,Parramatta,2,70
+2026-11-01,Notebook,Chatswood,9,108
+2026-11-02,Pen,Sydney Central,4,6.0
+2026-11-03,Water Bottle,Parramatta,11,143
+2026-11-04,Desk Lamp,Chatswood,6,210
+2026-11-05,Notebook,Sydney Central,1,12
+2026-11-06,Pen,Parramatta,8,12.0
+2026-11-07,Water Bottle,Chatswood,3,39
+2026-11-08,Desk Lamp,Sydney Central,10,350
+2026-11-01,Notebook,Parramatta,5,60
+2026-11-02,Pen,Chatswood,12,18.0
+2026-11-03,Water Bottle,Sydney Central,7,91
+2026-11-04,Desk Lamp,Parramatta,2,70
+2026-11-05,Notebook,Chatswood,9,108
+2026-11-06,Pen,Sydney Central,4,6.0
+2026-11-07,Water Bottle,Parramatta,11,143
+2026-11-08,Desk Lamp,Chatswood,6,210
+2026-11-01,Notebook,Sydney Central,1,12
+2026-11-02,Pen,Parramatta,8,12.0
+2026-11-03,Water Bottle,Chatswood,3,39
+2026-11-04,Desk Lamp,Sydney Central,10,350
+2026-11-05,Notebook,Parramatta,5,60
+2026-11-06,Pen,Chatswood,12,18.0
+2026-11-07,Water Bottle,Sydney Central,7,91
+2026-11-08,Desk Lamp,Parramatta,2,70
+2026-11-01,Notebook,Chatswood,9,108
+2026-11-02,Pen,Sydney Central,4,6.0
+2026-11-03,Water Bottle,Parramatta,11,143
+2026-11-04,Desk Lamp,Chatswood,6,210
+2026-11-05,Notebook,Sydney Central,1,12
+2026-11-06,Pen,Parramatta,8,12.0
+2026-11-07,Water Bottle,Chatswood,3,39
+2026-11-08,Desk Lamp,Sydney Central,10,350
+2026-11-01,Notebook,Parramatta,5,60
+2026-11-02,Pen,Chatswood,12,18.0
+2026-11-03,Water Bottle,Sydney Central,7,91
+2026-11-04,Desk Lamp,Parramatta,2,70
+2026-11-05,Notebook,Chatswood,9,108
+2026-11-06,Pen,Sydney Central,4,6.0
+2026-11-07,Water Bottle,Parramatta,11,143
+2026-11-08,Desk Lamp,Chatswood,6,210

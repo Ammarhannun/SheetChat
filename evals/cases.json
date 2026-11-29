@@ -1,0 +1,12 @@
+[
+  {"id":"mean-september","smoke":true,"request":"Compare the average measurement at each site during September 2026.","status":"ready","metric":"mean","group_by":"Site","measure":"Measurement","filters":[["Date","gte","2026-09-01"],["Date","lt","2026-10-01"]],"values":[15,30]},
+  {"id":"sum-september","smoke":true,"request":"Show the total measurement for each site during September 2026.","status":"ready","metric":"sum","group_by":"Site","measure":"Measurement","filters":[["Date","gte","2026-09-01"],["Date","lt","2026-10-01"]],"values":[30,60]},
+  {"id":"count-september","smoke":true,"request":"Count the readings for each site during September 2026.","status":"ready","metric":"count_rows","group_by":"Site","measure":null,"filters":[["Date","gte","2026-09-01"],["Date","lt","2026-10-01"]],"values":[2,2]},
+  {"id":"mean-all","smoke":true,"request":"Compare the average measurement at each site across all dates.","status":"ready","metric":"mean","group_by":"Site","measure":"Measurement","filters":[],"values":[25,50]},
+  {"id":"paraphrase","smoke":false,"request":"For each Site, what is the mean Measurement in September 2026?","status":"ready","metric":"mean","group_by":"Site","measure":"Measurement","filters":[["Date","gte","2026-09-01"],["Date","lt","2026-10-01"]],"values":[15,30]},
+  {"id":"one-site","smoke":false,"request":"Calculate the total Measurement for Site A across all dates, without grouping.","status":"ready","metric":"sum","group_by":null,"measure":"Measurement","filters":[["Site","eq","A"]],"values":[100]},
+  {"id":"october","smoke":false,"request":"Show the mean Measurement for each Site during October 2026.","status":"ready","metric":"mean","group_by":"Site","measure":"Measurement","filters":[["Date","gte","2026-10-01"],["Date","lt","2026-11-01"]],"values":[35,70]},
+  {"id":"ambiguous","smoke":false,"request":"Compare the measurements.","status":"clarification"},
+  {"id":"missing-column","smoke":false,"request":"Calculate mean Rainfall for each Site.","status":"unsupported"},
+  {"id":"unsupported-operation","smoke":false,"request":"Train a neural network to forecast next year's measurements.","status":"unsupported"}
+]

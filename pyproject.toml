@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "comp3110-data-explorer"
+version = "0.1.0"
+description = "A reviewable CSV analysis starter for the COMP3110 accelerator"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "numpy>=2.2,<3",
+  "pandas>=2.3,<3",
+  "pydantic>=2.11,<3",
+  "plotly>=6,<7",
+  "streamlit>=1.66,<2",
+]
+
+[project.optional-dependencies]
+cloud = ["openai>=2,<3"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.11,<1"]
+
+# Source distributions contain the runnable project, never arbitrary workspace files.
+[tool.hatch.build.targets.sdist]
+only-include = [
+  "src", "tests", "scripts", "docs", "examples",
+  "evals/README.md", "evals/run.py", "evals/cases.json", "evals/air_quality_cases.json",
+  "app.py", "pyproject.toml", "requirements.txt", "uv.lock", "README.md", "AGENTS.md",
+  ".python-version", ".env.example", ".streamlit/config.toml", ".gitattributes", ".gitignore",
+  "UBUNTU_IMPORT_MANIFEST.json", ".github",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/data_explorer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+extend-exclude = [".bootstrap", ".uv-cache", ".tmp", ".local-data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

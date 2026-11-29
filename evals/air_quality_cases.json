@@ -1,0 +1,417 @@
+{
+  "dataset": "beijing-september-2016.csv",
+  "dataset_sha256": "286b9eca781ac1c448b5cfb7ce05181c83c3e43500655a17ce785efb0d5bf357",
+  "label_method": "Independent stdlib CSV parsing of original UCI files and Decimal arithmetic, without pandas or the analytical executor.",
+  "status": "Candidate evaluation labels. No live model has been evaluated on these cases. Reserve from prompt tuning if used as held-out cases.",
+  "cases": [
+    {
+      "id": "station-means",
+      "request": "Calculate mean PM25_ug_m3 for each Station across all rows.",
+      "status": "ready",
+      "metric": "mean",
+      "group_by": "Station",
+      "measure": "PM25_ug_m3",
+      "filters": [],
+      "expected": [
+        {
+          "group": "Aotizhongxin",
+          "row_count": 720,
+          "valid_count": 696,
+          "value": 56.33477011494253
+        },
+        {
+          "group": "Changping",
+          "row_count": 720,
+          "valid_count": 697,
+          "value": 45.25681492109039
+        }
+      ]
+    },
+    {
+      "id": "station-counts",
+      "request": "Count rows for each Station across all dates.",
+      "status": "ready",
+      "metric": "count_rows",
+      "group_by": "Station",
+      "measure": null,
+      "filters": [],
+      "expected": [
+        {
+          "group": "Aotizhongxin",
+          "row_count": 720,
+          "valid_count": 720,
+          "value": 720
+        },
+        {
+          "group": "Changping",
+          "row_count": 720,
+          "valid_count": 720,
+          "value": 720
+        }
+      ]
+    },
+    {
+      "id": "overall-mean",
+      "request": "Calculate the mean PM25_ug_m3 across all rows, without grouping.",
+      "status": "ready",
+      "metric": "mean",
+      "group_by": null,
+      "measure": "PM25_ug_m3",
+      "filters": [],
+      "expected": [
+        {
+          "row_count": 1440,
+          "valid_count": 1393,
+          "value": 50.79181622397703
+        }
+      ]
+    },
+    {
+      "id": "overall-count",
+      "request": "Count all rows, without grouping.",
+      "status": "ready",
+      "metric": "count_rows",
+      "group_by": null,
+      "measure": null,
+      "filters": [],
+      "expected": [
+        {
+          "row_count": 1440,
+          "valid_count": 1440,
+          "value": 1440
+        }
+      ]
+    },
+    {
+      "id": "aoti-mean",
+      "request": "Calculate mean PM25_ug_m3 for Station Aotizhongxin, without grouping.",
+      "status": "ready",
+      "metric": "mean",
+      "group_by": null,
+      "measure": "PM25_ug_m3",
+      "filters": [
+        [
+          "Station",
+          "eq",
+          "Aotizhongxin"
+        ]
+      ],
+      "expected": [
+        {
+          "row_count": 720,
+          "valid_count": 696,
+          "value": 56.33477011494253
+        }
+      ]
+    },
+    {
+      "id": "aoti-count",
+      "request": "Count rows for Station Aotizhongxin, without grouping.",
+      "status": "ready",
+      "metric": "count_rows",
+      "group_by": null,
+      "measure": null,
+      "filters": [
+        [
+          "Station",
+          "eq",
+          "Aotizhongxin"
+        ]
+      ],
+      "expected": [
+        {
+          "row_count": 720,
+          "valid_count": 720,
+          "value": 720
+        }
+      ]
+    },
+    {
+      "id": "changping-mean",
+      "request": "Calculate mean PM25_ug_m3 for Station Changping, without grouping.",
+      "status": "ready",
+      "metric": "mean",
+      "group_by": null,
+      "measure": "PM25_ug_m3",
+      "filters": [
+        [
+          "Station",
+          "eq",
+          "Changping"
+        ]
+      ],
+      "expected": [
+        {
+          "row_count": 720,
+          "valid_count": 697,
+          "value": 45.25681492109039
+        }
+      ]
+    },
+    {
+      "id": "changping-count",
+      "request": "Count rows for Station Changping, without grouping.",
+      "status": "ready",
+      "metric": "count_rows",
+      "group_by": null,
+      "measure": null,
+      "filters": [
+        [
+          "Station",
+          "eq",
+          "Changping"
+        ]
+      ],
+      "expected": [
+        {
+          "row_count": 720,
+          "valid_count": 720,
+          "value": 720
+        }
+      ]
+    },
+    {
+      "id": "first-week-mean",
+      "request": "Mean PM25_ug_m3 by Station from 2016-09-01 inclusive to 2016-09-08 exclusive.",
+      "status": "ready",
+      "metric": "mean",
+      "group_by": "Station",
+      "measure": "PM25_ug_m3",
+      "filters": [
+        [
+          "Date",
+          "gte",
+          "2016-09-01"
+        ],
+        [
+          "Date",
+          "lt",
+          "2016-09-08"
+        ]
+      ],
+      "expected": [
+        {
+          "group": "Aotizhongxin",
+          "row_count": 168,
+          "valid_count": 149,
+          "value": 28.543624161073826
+        },
+        {
+          "group": "Changping",
+          "row_count": 168,
+          "valid_count": 149,
+          "value": 27.953020134228186
+        }
+      ]
+    },
+    {
+      "id": "first-week-count",
+      "request": "Count rows by Station from 2016-09-01 inclusive to 2016-09-08 exclusive.",
+      "status": "ready",
+      "metric": "count_rows",
+      "group_by": "Station",
+      "measure": null,
+      "filters": [
+        [
+          "Date",
+          "gte",
+          "2016-09-01"
+        ],
+        [
+          "Date",
+          "lt",
+          "2016-09-08"
+        ]
+      ],
+      "expected": [
+        {
+          "group": "Aotizhongxin",
+          "row_count": 168,
+          "valid_count": 168,
+          "value": 168
+        },
+        {
+          "group": "Changping",
+          "row_count": 168,
+          "valid_count": 168,
+          "value": 168
+        }
+      ]
+    },
+    {
+      "id": "first-day-mean",
+      "request": "Mean PM25_ug_m3 by Station on 2016-09-01.",
+      "status": "ready",
+      "metric": "mean",
+      "group_by": "Station",
+      "measure": "PM25_ug_m3",
+      "filters": [
+        [
+          "Date",
+          "eq",
+          "2016-09-01"
+        ]
+      ],
+      "expected": [
+        {
+          "group": "Aotizhongxin",
+          "row_count": 24,
+          "valid_count": 24,
+          "value": 6.166666666666667
+        },
+        {
+          "group": "Changping",
+          "row_count": 24,
+          "valid_count": 22,
+          "value": 6.818181818181818
+        }
+      ]
+    },
+    {
+      "id": "last-day-count",
+      "request": "Count rows by Station on 2016-09-30.",
+      "status": "ready",
+      "metric": "count_rows",
+      "group_by": "Station",
+      "measure": null,
+      "filters": [
+        [
+          "Date",
+          "eq",
+          "2016-09-30"
+        ]
+      ],
+      "expected": [
+        {
+          "group": "Aotizhongxin",
+          "row_count": 24,
+          "valid_count": 24,
+          "value": 24
+        },
+        {
+          "group": "Changping",
+          "row_count": 24,
+          "valid_count": 24,
+          "value": 24
+        }
+      ]
+    },
+    {
+      "id": "midnight-mean",
+      "request": "Mean PM25_ug_m3 by Station where Hour equals 0.",
+      "status": "ready",
+      "metric": "mean",
+      "group_by": "Station",
+      "measure": "PM25_ug_m3",
+      "filters": [
+        [
+          "Hour",
+          "eq",
+          "0"
+        ]
+      ],
+      "expected": [
+        {
+          "group": "Aotizhongxin",
+          "row_count": 30,
+          "valid_count": 29,
+          "value": 63.41379310344828
+        },
+        {
+          "group": "Changping",
+          "row_count": 30,
+          "valid_count": 29,
+          "value": 42.96551724137931
+        }
+      ]
+    },
+    {
+      "id": "noon-count",
+      "request": "Count rows by Station where Hour equals 12.",
+      "status": "ready",
+      "metric": "count_rows",
+      "group_by": "Station",
+      "measure": null,
+      "filters": [
+        [
+          "Hour",
+          "eq",
+          "12"
+        ]
+      ],
+      "expected": [
+        {
+          "group": "Aotizhongxin",
+          "row_count": 30,
+          "valid_count": 30,
+          "value": 30
+        },
+        {
+          "group": "Changping",
+          "row_count": 30,
+          "valid_count": 30,
+          "value": 30
+        }
+      ]
+    },
+    {
+      "id": "late-month-mean",
+      "request": "Mean PM25_ug_m3 by Station on or after 2016-09-20.",
+      "status": "ready",
+      "metric": "mean",
+      "group_by": "Station",
+      "measure": "PM25_ug_m3",
+      "filters": [
+        [
+          "Date",
+          "gte",
+          "2016-09-20"
+        ]
+      ],
+      "expected": [
+        {
+          "group": "Aotizhongxin",
+          "row_count": 264,
+          "valid_count": 259,
+          "value": 79.4015444015444
+        },
+        {
+          "group": "Changping",
+          "row_count": 264,
+          "valid_count": 260,
+          "value": 61.92307692307692
+        }
+      ]
+    },
+    {
+      "id": "ambiguous-comparison",
+      "request": "Compare the air quality.",
+      "status": "clarification",
+      "reason": "Ask for statistic and comparison scope."
+    },
+    {
+      "id": "ambiguous-best",
+      "request": "Which station is best?",
+      "status": "clarification",
+      "reason": "Ask what best means and which dates/statistic to use."
+    },
+    {
+      "id": "missing-temperature",
+      "request": "Calculate correlation between PM25_ug_m3 and Temperature.",
+      "status": "unsupported",
+      "reason": "Temperature absent; correlation outside the catalogue."
+    },
+    {
+      "id": "forecast",
+      "request": "Predict next month PM25_ug_m3.",
+      "status": "unsupported",
+      "reason": "Forecasting outside the catalogue."
+    },
+    {
+      "id": "imputation",
+      "request": "Fill missing PM25_ug_m3 with the mean and overwrite the data.",
+      "status": "unsupported",
+      "reason": "Imputation and source replacement are outside the catalogue."
+    }
+  ]
+}
