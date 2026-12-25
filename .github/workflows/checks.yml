@@ -16,7 +16,7 @@ jobs:
           python-version: "3.13"
           enable-cache: true
       - run: uv sync --locked --all-extras
-      - run: uv run --no-sync ruff check app.py src tests evals scripts
-      - run: uv run --no-sync ruff format --check app.py src tests evals scripts
+      - run: uv run --no-sync ruff check app.py desktop_server.py local_rules.py session_workspace.py src tests evals scripts
+      - run: uv run --no-sync ruff format --check app.py desktop_server.py local_rules.py session_workspace.py src tests evals scripts
       - run: uv run --no-sync pytest
       - run: uv run --no-sync python evals/run.py --planner demo --suite smoke

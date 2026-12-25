@@ -1,5 +1,7 @@
 # SheetChat
 
+[Project walkthrough and demo video](https://ammarhannun.github.io/projects/sheetchat.html#demo) · [Portfolio](https://ammarhannun.github.io/)
+
 A local CSV analysis application with a React interface, multi-file sessions and conversational exploration using Qwen 2.5 through Ollama.
 
 ## Features
